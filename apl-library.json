@@ -3,7 +3,7 @@
  "package": "johnnydep",
  "version": "1.0.0",
  "title": "مكتبة johnnydep للغة APL",
- "description": "مكتبة johnnydep للغة APL. كلمات عربية للغة APL تلف حزمة johnnydep.",
+ "description": "عرض شجرة اعتماديات حزم بايثون بأسماء عربية: التنزيل ورسم الشجرة.",
  "entry": "johnnydep_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
